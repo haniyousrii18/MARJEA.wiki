@@ -25,7 +25,7 @@
 A patient's history is usually scattered between clinics, papers and memory. Marjea puts the record with the **patient**: organise it, prepare for a visit, and share **only what you choose** with any doctor.
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["1. Record<br/>symptoms, medicines,<br/>documents"] --> B["2. See it on<br/>one timeline"]
     B --> C["3. Build a visit<br/>summary"]
     C --> D["4. Review and<br/>approve"]

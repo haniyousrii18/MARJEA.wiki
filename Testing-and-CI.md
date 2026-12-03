@@ -1,5 +1,3 @@
-# Testing and CI
-
 ## Run the tests
 
 ```bat

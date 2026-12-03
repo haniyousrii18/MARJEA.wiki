@@ -1,5 +1,3 @@
-# Features
-
 ## What works today
 
 | Area | Status |

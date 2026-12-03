@@ -1,5 +1,3 @@
-# Security and Privacy
-
 > This describes the design of an academic prototype. It is not a compliance or certification claim.
 
 ## Record ownership

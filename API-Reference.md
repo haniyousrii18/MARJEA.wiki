@@ -1,5 +1,3 @@
-# API Reference
-
 Base path `/api`, JSON in and out. Signed-in routes need `Authorization: Bearer <token>` and a patient account.
 
 ```json

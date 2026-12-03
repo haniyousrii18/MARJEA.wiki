@@ -1,5 +1,3 @@
-# Architecture
-
 ```mermaid
 flowchart TB
     P["Patient browser<br/>React + TypeScript"] -->|"REST / JSON"| API

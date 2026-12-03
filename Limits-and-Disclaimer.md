@@ -1,5 +1,3 @@
-# Limits and Disclaimer
-
 Marjea is a **graduation prototype**. It is not certified, not clinically validated, not production-ready, and claims no compliance with any healthcare regulation. All names and data are synthetic. It does not diagnose, prescribe or advise treatment.
 
 ## Known limits

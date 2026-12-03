@@ -1,5 +1,3 @@
-# Data Model
-
 The active, patient-owned tables. Every private row is reached through the patient profile.
 
 ```mermaid

@@ -1,5 +1,3 @@
-# Screens
-
 Captured from the running prototype with synthetic data. Click an image to open it full size.
 
 ## English

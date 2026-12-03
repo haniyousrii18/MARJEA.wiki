@@ -1,5 +1,3 @@
-# Getting Started
-
 Windows, using **Command Prompt (cmd)**. Run one line at a time.
 
 ## Requirements

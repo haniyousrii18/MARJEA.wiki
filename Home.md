@@ -37,7 +37,7 @@ The clinician opens the link and reads the approved summary. No account or app i
 
 ## Principles
 
-| | |
+| Principle | What it means |
 |---|---|
 | **The patient decides** | Nothing is saved or shared without confirmation. |
 | **Suggestions are not facts** | AI readings and drafts stay visibly unconfirmed until the patient confirms them. |

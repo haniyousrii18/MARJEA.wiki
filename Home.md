@@ -24,14 +24,9 @@
 
 A patient's history is usually scattered between clinics, papers and memory. Marjea puts the record with the **patient**: organise it, prepare for a visit, and share **only what you choose** with any doctor.
 
-```mermaid
-flowchart TB
-    A["1. Record<br/>symptoms, medicines,<br/>documents"] --> B["2. See it on<br/>one timeline"]
-    B --> C["3. Build a visit<br/>summary"]
-    C --> D["4. Review and<br/>approve"]
-    D --> E["5. Share a temporary,<br/>revocable QR link"]
-    E --> F["Clinician reads it,<br/>no account needed"]
-```
+<table><tr><td width="20%" align="center">📝<br><b>1. Record</b><br><sub>symptoms, medicines, documents</sub></td><td width="20%" align="center">🕒<br><b>2. Review</b><br><sub>everything on one timeline</sub></td><td width="20%" align="center">📋<br><b>3. Prepare</b><br><sub>build a visit summary</sub></td><td width="20%" align="center">✅<br><b>4. Approve</b><br><sub>you decide what is in it</sub></td><td width="20%" align="center">🔗<br><b>5. Share</b><br><sub>temporary, revocable QR link</sub></td></tr></table>
+
+The clinician opens the link and reads the approved summary. No account or app is needed.
 
 <table>
 <tr>
